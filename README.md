@@ -10,7 +10,7 @@ My edge: systems that run in **Hebrew and Arabic** markets, where most AI toolin
 
 ### What I build
 
-- **Workflow automation**: 100+ production n8n workflows across CRM, messaging, marketing and operations, with monitoring, safety nets, deploy and test discipline
+- **Workflow automation**: 150+ production n8n workflows across CRM, messaging, marketing and operations, with monitoring, safety nets, deploy and test discipline
 - **CRM automation and integrations**: lead intake and attribution, status rules, real-time alerts, safe bulk operations on Salesforce
 - **AI in the process**: AI agents on WhatsApp and Messenger, call analysis and scoring, classification and extraction that write back into the systems of record
 - **Measurement**: evaluation, cost per result and before/after studies, so every system has a number behind it
