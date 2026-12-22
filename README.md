@@ -37,6 +37,13 @@ Web forms, landing pages, Meta and Google ads, and click-to-WhatsApp feed one no
 - Found that hidden form fields stamped the same stale campaign on every submission. Fixed going forward and corrected **~600 historical records**
 - Automation across the stack saves an estimated **~300 hours a month (≈1.7 FTE)**, based on measured agent handling time
 
+### Case studies
+
+| Case study | In one line |
+|---|---|
+| 📈 [**Proving what AI agents are worth, to a CEO**](https://github.com/123idog/case-study-ai-agents-roi) | An executive dashboard that turns "are the agents worth it?" into defensible numbers (work done, cost, deals, speed), plus the measurement mistakes caught before the CEO saw them |
+| 💾 [**Cutting a live agent's model bill ~57% with prompt caching**](https://github.com/123idog/case-study-llm-prompt-caching) | Moving a 36K-token system prompt to explicit context caching: fingerprint checks, automatic fallback, a data-driven rollout switch, and quality proven against the model's own noise. Rollout in progress |
+
 ### Featured code
 
 **💬 [whatsapp-agent-service](https://github.com/123idog/whatsapp-agent-service)**: a reference implementation of a production WhatsApp AI agent in Python, built around what breaks in real traffic rather than the happy path.
