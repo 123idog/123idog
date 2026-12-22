@@ -71,7 +71,7 @@ Web forms, landing pages, Meta and Google ads, and click-to-WhatsApp feed one no
 
 | Repo | What's inside |
 |---|---|
-| 📘 [**n8n Production Playbook**](https://github.com/123idog/n8n-production-playbook) | Lessons from running 100+ live workflows: silent failures, memory blowups, race conditions, API behaviour the docs don't mention |
+| 📘 [**n8n Production Playbook**](https://github.com/123idog/n8n-production-playbook) | Lessons from running 150+ live workflows: silent failures, memory blowups, race conditions, API behaviour the docs don't mention |
 | 🤖 [**Claude Code for Automation Engineers**](https://github.com/123idog/claude-code-for-automation-engineers) | How I run a production stack with Claude Code: operating model, CLAUDE.md, memory, skills and guardrails |
 | 💬 [**WhatsApp AI Agent Design**](https://github.com/123idog/whatsapp-ai-agent-design) | Designing and operating production WhatsApp sales agents: methodology first, output guards, human handoff, CRM state, safety nets |
 | 📊 [**LLM Evaluation in Production**](https://github.com/123idog/llm-evaluation-in-production) | How to know whether an AI agent actually works: what to measure, measurement hygiene, replay, shadow mode, LLM-as-judge, observability, cost per result, choosing a model |
